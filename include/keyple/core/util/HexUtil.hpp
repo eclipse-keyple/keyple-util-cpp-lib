@@ -176,16 +176,6 @@ public:
 
 private:
     /**
-     * Byte to hex string conversion table
-     */
-    static const std::vector<std::string> mByteToHex;
-
-    /**
-     * Hex digit to nibble conversion table
-     */
-    static const std::vector<uint8_t> mHexToNibble;
-
-    /**
      *
      */
     HexUtil();
